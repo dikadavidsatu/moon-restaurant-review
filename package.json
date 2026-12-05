@@ -1,0 +1,1 @@
+{"description":"A one-sentence restaurant review of the Moon, in 200 characters.","license":"MIT","name":"moon-restaurant-review","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
